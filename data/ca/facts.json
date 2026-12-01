@@ -1,72 +1,72 @@
 {
-  "last_checked": "2026-11-04",
-  "data_status": "official_sources_added_review_institution_specific",
-  "intake": "Common entry terms include Fall (September), Winter (January) and Spring/Summer (May) where offered. Availability and deadlines vary by institution and programme.",
-  "dates": {
-    "source": "Individual university admissions calendars",
-    "rows": [
-      {
-        "date": "Fall · usually September",
-        "event": "A common major intake. Programme availability and application deadlines vary; some competitive programmes close many months in advance."
-      },
-      {
-        "date": "Winter · usually January",
-        "event": "Offered by some institutions and programmes; confirm availability and deadline on the official programme page."
-      },
-      {
-        "date": "Spring/Summer · often May",
-        "event": "Limited or programme-specific availability; do not assume every university offers this intake."
-      },
-      {
-        "date": "After receiving an offer",
-        "event": "Meet the offer acceptance, deposit, document and enrolment deadlines shown in your official letter."
-      }
-    ]
-  },
-  "maintenance": {
-    "monthly": 1954,
-    "annual": 23448,
-    "source": "IRCC minimum for one applicant outside Quebec applying on or after 2026-09-01; excludes tuition and transportation."
-  },
-  "institutions": {
-    "listed": 229,
-    "source": "https://www.wikidata.org/"
-  },
-  "fees": {
-    "international_undergraduate_average": 41746,
-    "international_graduate_average": 24028,
-    "academic_year": "2025/2026",
-    "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/250910/dq250910d-eng.htm"
-  },
-  "work_hours_per_week": 24,
-  "permit_wait": {
-    "note": "Not yet verified. Check the official immigration authority."
-  },
-  "fx": {
-    "CAD_BDT": 88.9616,
-    "date": "2026-11-04",
-    "source": "open.er-api.com"
-  },
-  "links": {
-    "study_permit": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html",
-    "dli_list": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
-    "funds": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
-    "pal_tal": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
-    "work": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
-    "pgwp": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
-    "scholarships": "https://www.educanada.ca/scholarships-bourses/searchAll-rechercheTous.aspx?lang=eng"
-  },
-  "sources": {
-    "country_profile": "https://cdn.jsdelivr.net/gh/mledoze/countries@master/countries.json",
-    "universities": "https://query.wikidata.org/sparql",
-    "exchange_rate": "https://open.er-api.com/",
-    "ircc": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada.html",
-    "tuition": "https://www150.statcan.gc.ca/n1/daily-quotidien/250910/dq250910d-eng.htm",
-    "scholarships": "https://www.educanada.ca/scholarships-bourses/searchAll-rechercheTous.aspx?lang=eng",
-    "population": "https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923a-eng.pdf"
-  },
-  "population": 41798407,
-  "population_year": 2026,
-  "population_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923a-eng.pdf",
-  "population_reference_date": "1 July 2026"
+ "last_checked": "2026-11-04",
+ "data_status": "official_sources_added_review_institution_specific",
+ "intake": "Common entry terms include Fall (September), Winter (January) and Spring/Summer (May) where offered. Availability and deadlines vary by institution and programme.",
+ "dates": {
+  "source": "Individual university admissions calendars",
+  "rows": [
+   {
+    "date": "Fall · usually September",
+    "event": "A common major intake. Programme availability and application deadlines vary; some competitive programmes close many months in advance."
+   },
+   {
+    "date": "Winter · usually January",
+    "event": "Offered by some institutions and programmes; confirm availability and deadline on the official programme page."
+   },
+   {
+    "date": "Spring/Summer · often May",
+    "event": "Limited or programme-specific availability; do not assume every university offers this intake."
+   },
+   {
+    "date": "After receiving an offer",
+    "event": "Meet the offer acceptance, deposit, document and enrolment deadlines shown in your official letter."
+   }
+  ]
+ },
+ "maintenance": {
+  "monthly": 1954,
+  "annual": 23448,
+  "source": "IRCC minimum for one applicant outside Quebec applying on or after 2026-09-01; excludes tuition and transportation."
+ },
+ "institutions": {
+  "listed": 229,
+  "source": "https://www.wikidata.org/"
+ },
+ "fees": {
+  "international_undergraduate_average": 41746,
+  "international_graduate_average": 24028,
+  "academic_year": "2025/2026",
+  "source": "https://www150.statcan.gc.ca/n1/daily-quotidien/250910/dq250910d-eng.htm"
+ },
+ "work_hours_per_week": 24,
+ "permit_wait": {
+  "note": "Not yet verified. Check the official immigration authority."
+ },
+ "fx": {
+  "CAD_BDT": 87.9849,
+  "date": "2026-12-01",
+  "source": "open.er-api.com"
+ },
+ "links": {
+  "study_permit": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/apply.html",
+  "dli_list": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/prepare/designated-learning-institutions-list.html",
+  "funds": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/financial-support.html",
+  "pal_tal": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/study-permit/get-documents/provincial-attestation-letter.html",
+  "work": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/work-off-campus.html",
+  "pgwp": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada/work/after-graduation/eligibility.html",
+  "scholarships": "https://www.educanada.ca/scholarships-bourses/searchAll-rechercheTous.aspx?lang=eng"
+ },
+ "sources": {
+  "country_profile": "https://cdn.jsdelivr.net/gh/mledoze/countries@master/countries.json",
+  "universities": "https://query.wikidata.org/sparql",
+  "exchange_rate": "https://open.er-api.com/",
+  "ircc": "https://www.canada.ca/en/immigration-refugees-citizenship/services/study-canada.html",
+  "tuition": "https://www150.statcan.gc.ca/n1/daily-quotidien/250910/dq250910d-eng.htm",
+  "scholarships": "https://www.educanada.ca/scholarships-bourses/searchAll-rechercheTous.aspx?lang=eng",
+  "population": "https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923a-eng.pdf"
+ },
+ "population": 41798407,
+ "population_year": 2026,
+ "population_source": "https://www150.statcan.gc.ca/n1/daily-quotidien/260923/dq260923a-eng.pdf",
+ "population_reference_date": "1 July 2026"
 }

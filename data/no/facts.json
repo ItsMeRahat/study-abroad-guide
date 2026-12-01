@@ -45,9 +45,9 @@
   "stated_on_page": 26
  },
  "fx": {
-  "NOK_BDT": 12.0,
-  "date": "2026-11-04",
-  "source": "approximate seed; replaced by scripts/update_rate.py and by the live rate when the page is opened online"
+  "NOK_BDT": 12.7746,
+  "date": "2026-12-01",
+  "source": "open.er-api.com"
  },
  "links": {
   "programme_search": "https://studyinnorway.no/study-opportunities",

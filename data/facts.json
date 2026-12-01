@@ -52,9 +52,9 @@
   "stated_on_page": 39
  },
  "fx": {
-  "SEK_BDT": 13.0,
-  "date": "2026-11-04",
-  "source": "approximate seed; replaced by scripts/update_rate.py"
+  "SEK_BDT": 12.1955,
+  "date": "2026-12-01",
+  "source": "open.er-api.com"
  },
  "links": {
   "programme_search": "https://www.universityadmissions.se/intl/search?freeText={name}",
